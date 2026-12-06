@@ -1,1 +1,2 @@
-# OtzarChat
+# Otzar Chat (unofficial)
+Upload all files including .github to a GitHub repository. Open Actions > Build APK > Run workflow. Download OtzarChat-APK from the completed run and extract app-debug.apk. Alternatively open in Android Studio and build a debug APK. The app uses the original website and its login and credit limits. DOM selectors and mobile layout are untested. The website button disables automatic chat opening to allow login and navigation. This is not an official Otzar app.
